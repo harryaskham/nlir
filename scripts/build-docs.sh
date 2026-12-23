@@ -41,9 +41,9 @@ cat > "$out/.head.html" <<'HTML'
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="nlir — natural-language IR">
 <meta property="og:description" content="A small language for programs over data and meaning: exact structure and model-realised semantics in one evaluator — forwards and backwards.">
-<meta property="og:image" content="og.png">
+<meta property="og:image" content="https://a.skh.am/nlir/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="og.png">
+<meta name="twitter:image" content="https://a.skh.am/nlir/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23121418'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' fill='%235cc6a8' text-anchor='middle'%3En·%3C/text%3E%3C/svg%3E">
 HTML
 
